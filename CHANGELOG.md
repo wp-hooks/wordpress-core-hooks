@@ -19,7 +19,6 @@ This document is automatically generated from the hooks extracted from WordPress
 - [`wp_ai_client_prevent_embedding`](https://developer.wordpress.org/reference/hooks/wp_ai_client_prevent_embedding/) - Filters whether to prevent the embedding generation from being executed.
 - [`wp_application_password_created_email`](https://developer.wordpress.org/reference/hooks/wp_application_password_created_email/) - Filters the contents of the email notification sent to a user when a new application password is created.
 - [`wp_change_password_url`](https://developer.wordpress.org/reference/hooks/wp_change_password_url/) - Filters the well-known change password URL (/.well-known/change-password).
-- [`wp_dashboard_on_this_day_query_args`](https://developer.wordpress.org/reference/hooks/wp_dashboard_on_this_day_query_args/) - Filters the arguments used to query posts for the On This Day section.
 - [`wp_enable_random_content_redirect`](https://developer.wordpress.org/reference/hooks/wp_enable_random_content_redirect/) - Filters whether random content redirects are enabled.
 - [`wp_feed_namespaces`](https://developer.wordpress.org/reference/hooks/wp_feed_namespaces/) - Filters the XML namespaces of a feed's root element.
 - [`wp_generate_animated_image_subsizes`](https://developer.wordpress.org/reference/hooks/wp_generate_animated_image_subsizes/) - Filters whether client-side media processing preserves animation in image sub-sizes.
@@ -36,6 +35,7 @@ This document is automatically generated from the hooks extracted from WordPress
 - [`widget_categories_args`](https://developer.wordpress.org/reference/hooks/widget_categories_args/) - The <code>show_count</code> and <code>hierarchical</code> arguments in <code>$cat_args</code> are now booleans instead of the numeric strings '0' and '1'.
 - [`widget_categories_dropdown_args`](https://developer.wordpress.org/reference/hooks/widget_categories_dropdown_args/) - The <code>show_count</code> and <code>hierarchical</code> arguments in <code>$cat_args</code> are now booleans instead of the numeric strings '0' and '1'.
 - [`wp_ability_permission_result`](https://developer.wordpress.org/reference/hooks/wp_ability_permission_result/) - Also fires with <code>false</code> when a required capability is missing.
+- [`wp_ability_validate_input`](https://developer.wordpress.org/reference/hooks/wp_ability_validate_input/) - Also runs with sanitized input when sanitization changes the value.
 - [`wp_ai_client_default_request_timeout`](https://developer.wordpress.org/reference/hooks/wp_ai_client_default_request_timeout/) - Added the <code>$builder_type</code> parameter.
 - [`wp_ai_client_{$event_name}`](https://developer.wordpress.org/reference/hooks/wp_ai_client_event_name/) - Added the <code>wp_ai_client_before_generate_embedding</code> and <code>wp_ai_client_after_generate_embedding</code> action hooks.
 - [`wp_create_application_password`](https://developer.wordpress.org/reference/hooks/wp_create_application_password/) - The values in <code>$new_item</code> and <code>$args</code> are unslashed.

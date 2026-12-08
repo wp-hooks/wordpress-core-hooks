@@ -53011,11 +53011,16 @@
             "type": "filter",
             "doc": {
                 "description": "Filters the input validation result for an ability.",
-                "long_description": "Allows developers to add custom validation logic on top of the default JSON Schema validation. If default validation already failed, the filter receives the WP_Error object and can add additional error information or override it. If default validation passed, the filter can add additional validation checks and return a WP_Error if those checks fail.",
+                "long_description": "Allows developers to add custom validation logic on top of the default JSON Schema validation. If default validation already failed, the filter receives the WP_Error object and can add additional error information or override it. If default validation passed, the filter can add additional validation checks and return a WP_Error if those checks fail.\n During input preparation, this filter runs again with sanitized input if sanitization changes the value and completes without an error.",
                 "tags": [
                     {
                         "name": "since",
                         "content": "7.1.0"
+                    },
+                    {
+                        "name": "since",
+                        "content": "7.2.0",
+                        "description": "Also runs with sanitized input when sanitization changes the value."
                     },
                     {
                         "name": "param",
@@ -53043,7 +53048,7 @@
                         "variable": "$ability_name"
                     }
                 ],
-                "long_description_html": "<p>Allows developers to add custom validation logic on top of the default JSON Schema validation. If default validation already failed, the filter receives the WP_Error object and can add additional error information or override it. If default validation passed, the filter can add additional validation checks and return a WP_Error if those checks fail.</p>"
+                "long_description_html": "<p>Allows developers to add custom validation logic on top of the default JSON Schema validation. If default validation already failed, the filter receives the WP_Error object and can add additional error information or override it. If default validation passed, the filter can add additional validation checks and return a WP_Error if those checks fail.</p> <p>During input preparation, this filter runs again with sanitized input if sanitization changes the value and completes without an error.</p>"
             },
             "args": 3
         },
@@ -54746,31 +54751,6 @@
                 "long_description_html": "<p>Used for file replication.</p>"
             },
             "args": 2
-        },
-        {
-            "name": "wp_dashboard_on_this_day_query_args",
-            "file": "wp-admin/includes/dashboard.php",
-            "type": "filter",
-            "doc": {
-                "description": "Filters the arguments used to query posts for the On This Day section.",
-                "long_description": "",
-                "tags": [
-                    {
-                        "name": "since",
-                        "content": "7.2.0"
-                    },
-                    {
-                        "name": "param",
-                        "content": "WP_Query arguments.",
-                        "types": [
-                            "array"
-                        ],
-                        "variable": "$args"
-                    }
-                ],
-                "long_description_html": ""
-            },
-            "args": 1
         },
         {
             "name": "wp_dashboard_widgets",
